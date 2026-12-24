@@ -1,0 +1,7 @@
+__pycache__/
+.env*
+config.json
+auth.json
+token.json
+secrets/
+.venv/
